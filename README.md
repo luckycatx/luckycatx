@@ -1,4 +1,4 @@
-🍁 [oatcat.org](https://oatcat.org)
+🍁 [oatcat.org](https://github.com/orgs/oatcatx/repositories)
 
 <div align="center">
   <a href="https://github.com/luckycatx">
